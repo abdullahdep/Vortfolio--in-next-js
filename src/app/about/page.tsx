@@ -30,9 +30,42 @@ export default function About() {
 
   
   return (
-    <main className="">
-      <Image className="h-[50vh] mt-[-30] bg-blue-300">
-</Image>
+
+<main className="">
+<div className="h-[30vh] bg-[#0066FF] -mt-[25px] flex flex-col items-center justify-center text-center gap-4">
+
+  {/* Title */}
+  <p className="font-black text-white text-4xl min-md:text-2xl">Vortfolio</p>
+
+  {/* Contact Info */}
+  <div className="flex flex-wrap text-white gap-4 justify-center">
+    <Link href="https://maps.app.goo.gl/WYPhRybT4UkXmARH7">
+      <address className="flex items-center gap-2">
+        <i className="fas fa-map-marker-alt"></i> Lahore, Pakistan
+      </address>
+    </Link>
+
+    <Link href="tel:+923258262310" className="flex items-center gap-2">
+      <i className="fas fa-phone"></i> +923258262310
+    </Link>
+
+    <Link href="mailto:abdullah8j03@gmail.com" className="flex items-center gap-2">
+      <i className="fas fa-envelope"></i> abdullah8j03@gmail.com
+    </Link>
+  </div>
+
+  {/* Social Icons */}
+  <div className="flex text-white gap-6 text-2xl">
+    <a href="https://www.linkedin.com/in/abdullah-ai-dev/" target="_blank" className="hover:text-gray-200">
+      <i className="fab fa-linkedin"></i>
+    </a>
+
+    <a href="https://github.com/abdullahdep" target="_blank" className="hover:text-gray-200">
+      <i className="fab fa-github"></i>
+    </a>
+  </div>
+
+</div>
 
 
 <div className="min-md:mx-30">
@@ -189,7 +222,7 @@ export default function About() {
               </button>
 
               {openIndex === index && (
-                <div className="px-6 py-2  border  border-[#0066FF] rounded-full text-gray-700 animate-fadeIn  shadow-md shadow-blue-300/80 ">
+                <div className="px-6 max-md:p-12 py-2  border  border-[#0066FF] rounded-full text-gray-700 animate-fadeIn  shadow-md shadow-blue-300/80 ">
                   {faq.answer}
                 </div>
               )}

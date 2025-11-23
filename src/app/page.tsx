@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Fullscreenmenu from "../../componets/fullscreenmenu";
+// import Fullscreenmenu from "../../componets/fullscreenmenu";
 export default function Home() {
   console.log("Home page rendered");
   return (
